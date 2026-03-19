@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Tây Á Group",
+    "subtitle": "Saffron & Quà tặng cao cấp",
+    "imageUrl": "",
+    "buttonLabel": "Mua sắm ngay",
+    "buttonUrl": "/store"
+  },
+  {
+    "title": "Mỹ phẩm Taya",
+    "subtitle": "Kem chống nắng, Serum B5, Xịt khoáng",
+    "imageUrl": "",
+    "buttonLabel": "Xem danh mục",
+    "buttonUrl": "/categories/my-pham"
+  },
+  {
+    "title": "Quà doanh nghiệp",
+    "subtitle": "Quà Trung Thu, Quà Tết — thiết kế theo yêu cầu",
+    "imageUrl": "",
+    "buttonLabel": "Khám phá",
+    "buttonUrl": "/categories/qua-doanh-nghiep"
+  }
+]
