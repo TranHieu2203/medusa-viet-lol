@@ -1,3 +1,6 @@
+# Line endings: normalize to LF in repo; Git will convert to CRLF on Windows checkout when core.autocrlf=true
+* text=auto
+
 *.mdx linguist-detectable=false
 *.md linguist-detectable=false
 *.yaml linguist-detectable=false
